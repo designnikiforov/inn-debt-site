@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inn Debt — Support</title>
+<style>body{margin:0;background:#FBF1DC;color:#38200A;font:17px/1.6 -apple-system,system-ui,sans-serif}main{max-width:680px;margin:0 auto;padding:32px 20px 80px}h1{color:#74260C;font-size:28px;line-height:1.25}h2{color:#74260C;font-size:19px;margin-top:28px}a{color:#8A3A10}nav{display:flex;gap:8px;margin-bottom:24px}button{background:#fff;color:#74260C;border:2px solid #74260C;border-radius:12px;padding:8px 18px;font:inherit;font-weight:700;cursor:pointer}button.on{background:#74260C;color:#fff}</style></head><body><main>
+<nav><button id="b-en">EN</button><button id="b-ru">RU</button></nav>
+<section lang="en"><h1>Inn Debt — Support</h1><p>A question, a bug or an idea? Write to <a href="mailto:inndebt@gmail.com">inndebt@gmail.com</a>. Please mention your phone model and the table number.</p>
+<h2>Restore a purchase</h2><p>Open the settings (the gear), tap No Ads, then restore your purchase. Use the same Apple or Google account you bought it with.</p>
+<h2>Progress</h2><p>Progress is stored on your device. If you delete the game, it may be lost.</p>
+<p><a href="../privacy/">Privacy Policy</a></p></section>
+<section lang="ru"><h1>Inn Debt — Поддержка</h1><p>Есть вопрос, ошибка или идея? Напишите на <a href="mailto:inndebt@gmail.com">inndebt@gmail.com</a>. Укажите, пожалуйста, модель телефона и номер стола.</p>
+<h2>Вернуть покупку</h2><p>Откройте настройки (шестерёнка), нажмите «Без рекламы» и восстановите покупку. Нужен тот же аккаунт Apple или Google, с которого вы покупали.</p>
+<h2>Прогресс</h2><p>Прогресс хранится на вашем устройстве. Если удалить игру, он может пропасть.</p>
+<p><a href="../privacy/">Политика конфиденциальности</a></p></section>
+</main><script>function set(l){document.querySelectorAll('section').forEach(function(s){s.style.display=s.lang===l?'block':'none'});document.documentElement.lang=l;['en','ru'].forEach(function(x){document.getElementById('b-'+x).className=x===l?'on':''})}document.getElementById('b-en').onclick=function(){set('en')};document.getElementById('b-ru').onclick=function(){set('ru')};var q=new URLSearchParams(location.search).get('lang');set(q==='ru'||q==='en'?q:((navigator.language||'en').toLowerCase().indexOf('ru')===0?'ru':'en'));</script></body></html>
